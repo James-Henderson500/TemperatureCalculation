@@ -1,0 +1,14 @@
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/bin/Debug/net9.0/TemperatureConversion
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/bin/Debug/net9.0/TemperatureConversion.deps.json
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/bin/Debug/net9.0/TemperatureConversion.runtimeconfig.json
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/bin/Debug/net9.0/TemperatureConversion.dll
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/bin/Debug/net9.0/TemperatureConversion.pdb
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.GeneratedMSBuildEditorConfig.editorconfig
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.AssemblyInfoInputs.cache
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.AssemblyInfo.cs
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.csproj.CoreCompileInputs.cache
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.dll
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/refint/TemperatureConversion.dll
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.pdb
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/TemperatureConversion.genruntimeconfig.cache
+/Users/james.henderson/_dev/kata-5-temperature-calculation/TemperatureConversion/obj/Debug/net9.0/ref/TemperatureConversion.dll
